@@ -471,3 +471,62 @@ nav .wrapper {
     transform: translateY(-2px);
   }
 }
+
+/* Align the logo and menu button on opposite sides on smaller screens. */
+@media screen and (max-width: 1160px) {
+  nav .wrapper {
+    padding-inline: clamp(16px, 4vw, 30px);
+  }
+
+  nav .wrapper .options {
+    width: 100%;
+    min-width: 0;
+    flex: 1 1 auto;
+    justify-content: space-between;
+  }
+
+  nav .mobile-menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    line-height: 1;
+  }
+
+  nav .mobile-menu-toggle:focus-visible {
+    outline: 2px solid #93c5fd;
+    outline-offset: 3px;
+    border-radius: 8px;
+  }
+}
+
+.dim_text,
+.dim_text_size {
+  color: #a1a6bc;
+}
+
+.mobile-nav {
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  box-sizing: border-box;
+  overflow-y: auto;
+  visibility: hidden;
+}
+
+.mobile-nav.active {
+  visibility: visible;
+}
+
+@media screen and (min-width: 1161px) {
+  .mobile-nav {
+    display: none;
+  }
+}
+
+.header {
+  min-height: 100svh;
+}

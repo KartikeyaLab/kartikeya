@@ -1,10 +1,6 @@
 <!doctype html>
 <html lang="en" class="scroll-smooth">
   <head>
-    <script
-      type="text/javascript"
-      src="/___vscode_livepreview_injected_script"
-    ></script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kartikeya Lab</title>
@@ -742,15 +738,15 @@
               <li><a href="#">Home</a></li>
               <li><a href="#about">About</a></li>
               <li><a href="#projects">Projects</a></li>
-              <li><a href="#skills">Skills</a></li>
               <li><a href="#resources">Resources</a></li>
-              <li><a href="#contact">Contact Me</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#contact">Contact</a></li>
               <li>
                 <a
                   href="https://github.com/KartikeyaLab"
                   target="_blank"
                   rel="noopener"
-                  >Github</a
+                  >GitHub</a
                 >
               </li>
             </ul>
@@ -773,16 +769,16 @@
           <li><a href="#">Home</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#skills">Skills</a></li>
           <li><a href="#resources">Resources</a></li>
-          <li><a href="#contact">Contact Me</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
 
           <li>
             <a
               href="https://github.com/KartikeyaLab"
               target="_blank"
               rel="noopener"
-              >Github</a
+              >GitHub</a
             >
           </li>
         </ul>
@@ -812,8 +808,8 @@
         <p
           class="text-zinc-300 text-base md:text-lg max-w-xl mb-6 leading-relaxed fade-element"
         >
-          Student, builder, black belt, and curious mind crafting clean software
-          and exploring AI.
+          Building thoughtful software and forever fascinated by the
+          possibilities of what could be.
         </p>
 
         <div class="flex flex-wrap justify-center items-center gap-3 mb-7">
@@ -5984,7 +5980,9 @@
         <p
           class="text-zinc-400 text-base md:text-lg leading-relaxed md:leading-loose mt-2 md:mt-3"
         >
-          Thanks for being here.
+          Thanks for being here. <br />The road ahead could be a million miles
+          long, but the greatest joy you will ever have is the one in front of
+          you.
         </p>
 
         <p
@@ -5992,6 +5990,7 @@
         >
           With love and quiet awe,
         </p>
+
         <div class="sign">Kartikeya</div>
       </section>
 
@@ -6013,8 +6012,8 @@
               About Me
             </h2>
             <p class="text-zinc-400 text-base md:text-lg mt-4">
-              I’m Kartikeya, I was born 282 years after the death of Sir Isaac
-              Newton.
+              I was born 282 years after the death of Sir Isaac Newton, and I
+              share his curiosity about how things work.
             </p>
           </div>
 
@@ -6225,6 +6224,14 @@
         const byId = (id) => document.getElementById(id);
         const yearEl = byId("year");
         if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+        window
+          .matchMedia("(min-width: 1161px)")
+          .addEventListener("change", (event) => {
+            if (event.matches) {
+              document.getElementById("mobileMenu")?.classList.remove("active");
+            }
+          });
 
         const menu = byId("mobileMenu");
         byId("openMobileMenu")?.addEventListener("click", () =>
